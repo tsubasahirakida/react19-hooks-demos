@@ -1,0 +1,57 @@
+:root {
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.6;
+  color-scheme: light dark;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 32px 16px;
+}
+
+button {
+  font-size: 1rem;
+  padding: 8px 16px;
+  margin: 16px 0;
+  cursor: pointer;
+}
+
+code {
+  font-family: ui-monospace, Consolas, monospace;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: rgba(127, 127, 127, 0.15);
+}
+
+.buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.lists {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.lists ul {
+  padding: 0;
+  list-style: none;
+}
+
+.lists li {
+  margin: 8px 0;
+}
+
+.lists input {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  font-size: 1rem;
+  padding: 4px 8px;
+}
