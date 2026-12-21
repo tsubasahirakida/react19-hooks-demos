@@ -1,0 +1,128 @@
+:root {
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.6;
+  color-scheme: light dark;
+}
+
+body {
+  margin: 0;
+  padding-bottom: 240px;
+}
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 32px 16px;
+}
+
+button {
+  font-size: 1rem;
+  padding: 8px 16px;
+  margin: 8px 0;
+  cursor: pointer;
+}
+
+button + button {
+  margin-left: 8px;
+}
+
+select,
+input {
+  font-size: 1rem;
+  padding: 4px 8px;
+}
+
+label {
+  display: inline-block;
+  margin: 8px 16px 8px 0;
+}
+
+.box {
+  border: 1px solid rgba(127, 127, 127, 0.5);
+  border-radius: 8px;
+  padding: 8px 16px;
+  margin: 16px 0;
+}
+
+.columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.big {
+  font-size: 2rem;
+  margin: 0;
+}
+
+code {
+  font-family: ui-monospace, Consolas, monospace;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: rgba(127, 127, 127, 0.15);
+}
+
+.log-panel {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 220px;
+  display: flex;
+  flex-direction: column;
+  border-top: 2px solid rgba(127, 127, 127, 0.5);
+  background: Canvas;
+  font-size: 0.875rem;
+}
+
+.log-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 0 16px;
+}
+
+.log-header button {
+  font-size: 0.875rem;
+  padding: 2px 8px;
+  margin: 4px 0;
+}
+
+#log {
+  flex: 1;
+  overflow-y: auto;
+  margin: 0;
+  padding: 0 16px 8px 48px;
+  font-family: ui-monospace, Consolas, monospace;
+}
+
+.chat-light {
+  background: #ffffff;
+  color: #222222;
+}
+
+.chat-dark {
+  background: #222222;
+  color: #eeeeee;
+}
+
+.tooltip-buttons {
+  display: flex;
+  gap: 32px;
+  margin-top: 96px;
+}
+
+.tooltip-buttons button + button {
+  margin-left: 0;
+}
+
+.tooltip {
+  position: fixed;
+  width: 200px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  background: #333333;
+  color: #ffffff;
+  font-size: 0.875rem;
+  pointer-events: none;
+}
