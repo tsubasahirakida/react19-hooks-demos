@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>react-compiler</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <aside class="log-panel">
+      <div class="log-header">
+        <strong>ProductList のレンダリング回数</strong>
+        <button type="button" id="clear-log">0 に戻す</button>
+      </div>
+      <ul id="render-counts"></ul>
+      <ol id="log"></ol>
+    </aside>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
